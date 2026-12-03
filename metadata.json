@@ -1,0 +1,6 @@
+{
+  "name": "MEOWMORIES",
+  "description": "MEOWMORIES (meowmories.page.gd) menghadirkan koleksi template Canva photostrip bergaya luxury minimalist editorial. Mudah diedit di HP & laptop tanpa Canva Pro, siap cetak 2x6 inch & 4R.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
