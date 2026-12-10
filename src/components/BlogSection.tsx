@@ -31,7 +31,7 @@ export const BlogSection: React.FC<BlogSectionProps> = ({ onOpenArticle, onOpenB
             <button
               type="button"
               onClick={onOpenBlogPage}
-              className="inline-flex items-center gap-2 px-5 py-2.5 rounded-full border border-espresso/25 text-xs font-semibold text-espresso hover:bg-espresso hover:text-white transition-colors whitespace-nowrap shrink-0 self-start sm:self-auto"
+              className="inline-flex items-center gap-2 px-5 py-2.5 rounded-full border border-espresso/25 bg-white hover:bg-espresso hover:text-white hover:border-espresso active:bg-clay active:text-white active:border-clay text-xs font-semibold text-espresso transition-all duration-150 active:scale-[0.97] whitespace-nowrap shrink-0 self-start sm:self-auto cursor-pointer"
             >
               <span>Lihat Semua ({ARTICLES.length})</span>
               <span aria-hidden="true">→</span>

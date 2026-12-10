@@ -128,7 +128,7 @@ export const Navbar: React.FC<NavbarProps> = ({
           <button
             type="button"
             onClick={() => onNavigate('shop')}
-            className="hidden md:inline-flex items-center justify-center px-5 py-2.5 rounded-full bg-espresso hover:bg-clay text-white text-xs font-semibold tracking-[0.04em] transition-colors whitespace-nowrap shrink-0"
+            className="hidden md:inline-flex items-center justify-center px-5 py-2.5 rounded-full bg-espresso hover:bg-clay active:bg-moss text-white text-xs font-semibold tracking-[0.04em] transition-all duration-150 active:scale-[0.97] whitespace-nowrap shrink-0 cursor-pointer"
           >
             Semua Produk
           </button>
@@ -235,7 +235,7 @@ export const Navbar: React.FC<NavbarProps> = ({
               setMobileOpen(false);
               onNavigate('shop');
             }}
-            className="mt-4 py-3.5 px-6 rounded-full bg-espresso text-white text-xs font-semibold text-center"
+            className="mt-4 py-3.5 px-6 rounded-full bg-espresso hover:bg-clay active:bg-moss text-white text-xs font-semibold text-center transition-all duration-150 active:scale-[0.97] cursor-pointer"
           >
             Semua Produk
           </button>

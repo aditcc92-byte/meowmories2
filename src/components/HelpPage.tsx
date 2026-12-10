@@ -75,12 +75,12 @@ export const HelpPage: React.FC<HelpPageProps> = ({
           }}
         />
 
-        <div className="relative z-10 max-w-[820px] mx-auto px-5 sm:px-8 py-14 sm:py-20 text-center space-y-4 reveal-el from-bottom">
-          <h1 className="font-serif text-[clamp(36px,4.8vw,56px)] font-normal leading-[1.08] tracking-[-0.02em] text-espresso text-balance">
+        <div className="relative z-10 max-w-[920px] mx-auto px-5 sm:px-8 py-14 sm:py-20 text-center space-y-4 reveal-el from-bottom">
+          <h1 className="font-serif text-[clamp(42px,5.4vw,72px)] font-normal leading-[1.04] tracking-[-0.02em] text-espresso text-balance">
             Frequently asked <em className="italic text-clay">questions.</em>
           </h1>
 
-          <p className="text-sm sm:text-[15px] text-espresso/80 max-w-xl mx-auto leading-[1.75]">
+          <p className="text-base sm:text-[17px] text-espresso/80 max-w-xl mx-auto leading-[1.7]">
             Butuh bantuan atau punya pertanyaan seputar cara order dan penggunaan template Meowmories? Temukan jawabannya di sini.
           </p>
 
@@ -89,7 +89,7 @@ export const HelpPage: React.FC<HelpPageProps> = ({
               <button
                 type="button"
                 onClick={onOpenContactPage}
-                className="inline-flex items-center justify-center gap-2 px-7 py-3.5 rounded-full bg-espresso hover:bg-clay text-white text-xs font-semibold tracking-[0.04em] transition-colors whitespace-nowrap"
+                className="inline-flex items-center justify-center gap-2 px-7 py-3.5 rounded-full bg-espresso hover:bg-clay active:bg-moss text-white text-xs font-semibold tracking-[0.04em] transition-all duration-150 active:scale-[0.97] whitespace-nowrap cursor-pointer"
               >
                 <span>Hubungi Kami</span>
                 <span aria-hidden="true">→</span>
@@ -101,7 +101,7 @@ export const HelpPage: React.FC<HelpPageProps> = ({
                 )}`}
                 target="_blank"
                 rel="noopener noreferrer"
-                className="inline-flex items-center justify-center gap-2 px-7 py-3.5 rounded-full bg-espresso hover:bg-clay text-white text-xs font-semibold tracking-[0.04em] transition-colors whitespace-nowrap"
+                className="inline-flex items-center justify-center gap-2 px-7 py-3.5 rounded-full bg-espresso hover:bg-clay active:bg-moss text-white text-xs font-semibold tracking-[0.04em] transition-all duration-150 active:scale-[0.97] whitespace-nowrap cursor-pointer"
               >
                 <span>Hubungi Kami</span>
                 <span aria-hidden="true">→</span>
@@ -199,7 +199,7 @@ export const HelpPage: React.FC<HelpPageProps> = ({
               />
               <button
                 type="submit"
-                className="px-7 py-3.5 rounded-full bg-espresso hover:bg-clay text-white text-xs font-semibold tracking-[0.04em] transition-colors whitespace-nowrap shrink-0"
+                className="px-7 py-3.5 rounded-full bg-espresso hover:bg-clay active:bg-moss text-white text-xs font-semibold tracking-[0.04em] transition-all duration-150 active:scale-[0.97] whitespace-nowrap shrink-0 cursor-pointer"
               >
                 Berlangganan →
               </button>

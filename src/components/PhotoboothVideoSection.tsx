@@ -64,7 +64,7 @@ export const PhotoboothVideoSection: React.FC<PhotoboothVideoSectionProps> = ({
           <button
             type="button"
             onClick={onOpenShopPage}
-            className="inline-flex items-center gap-2 px-6 py-3 rounded-full bg-espresso hover:bg-clay text-white text-xs font-semibold tracking-[0.04em] transition-colors whitespace-nowrap shrink-0 self-start md:self-auto"
+            className="inline-flex items-center gap-2 px-6 py-3 rounded-full bg-espresso hover:bg-clay active:bg-moss text-white text-xs font-semibold tracking-[0.04em] transition-all duration-150 active:scale-[0.97] whitespace-nowrap shrink-0 self-start md:self-auto cursor-pointer"
           >
             <span>Pilih Template Photostrip</span>
             <span aria-hidden="true">→</span>

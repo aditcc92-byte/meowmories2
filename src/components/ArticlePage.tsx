@@ -77,7 +77,7 @@ export const ArticlePage: React.FC<ArticlePageProps> = ({
           <button
             type="button"
             onClick={onBackToBlog}
-            className="inline-flex items-center gap-2 px-5 py-2.5 rounded-full border border-atelier text-xs font-semibold text-espresso hover:bg-linen transition-colors"
+            className="inline-flex items-center gap-2 px-5 py-2.5 rounded-full border border-atelier bg-white hover:bg-espresso hover:text-white hover:border-espresso active:bg-clay active:text-white active:border-clay text-xs font-semibold text-espresso transition-all duration-150 active:scale-[0.97] cursor-pointer"
           >
             ← Semua Artikel Blog
           </button>
@@ -85,7 +85,7 @@ export const ArticlePage: React.FC<ArticlePageProps> = ({
           <button
             type="button"
             onClick={onOpenShopPage}
-            className="inline-flex items-center gap-2 px-6 py-3 rounded-full bg-espresso hover:bg-clay text-white text-xs font-semibold tracking-[0.04em] transition-colors"
+            className="inline-flex items-center gap-2 px-6 py-3 rounded-full bg-espresso hover:bg-clay active:bg-moss text-white text-xs font-semibold tracking-[0.04em] transition-all duration-150 active:scale-[0.97] cursor-pointer"
           >
             Lihat Template Photostrip →
           </button>

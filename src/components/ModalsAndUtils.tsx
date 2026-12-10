@@ -156,7 +156,7 @@ export const QuickViewModal: React.FC<{
                 href={targetUrl}
                 target="_blank"
                 rel="noopener noreferrer"
-                className="w-full py-3.5 px-6 rounded-full bg-clay hover:bg-espresso text-white text-center text-xs font-semibold tracking-[0.04em] transition-colors"
+                className="w-full py-3.5 px-6 rounded-full bg-clay hover:bg-espresso active:bg-moss text-white text-center text-xs font-semibold tracking-[0.04em] transition-all duration-150 active:scale-[0.97] cursor-pointer"
               >
                 Beli Sekarang di Lynk.id →
               </a>
@@ -250,7 +250,7 @@ export const ArticleModal: React.FC<{
                 onClose();
                 onExploreTemplates();
               }}
-              className="px-6 py-3 rounded-full bg-espresso hover:bg-clay text-white text-xs font-semibold tracking-[0.04em] transition-colors"
+              className="px-6 py-3 rounded-full bg-espresso hover:bg-clay active:bg-moss text-white text-xs font-semibold tracking-[0.04em] transition-all duration-150 active:scale-[0.97] cursor-pointer"
             >
               Lihat Template Photostrip →
             </button>

@@ -96,7 +96,7 @@ export const HelpSection: React.FC<HelpSectionProps> = ({ onOpenHelpPage }) => {
                 <button
                   type="button"
                   onClick={() => scrollToSection('shop')}
-                  className="inline-flex items-center gap-2.5 px-7 py-3.5 rounded-full bg-espresso hover:bg-clay text-white text-xs font-semibold tracking-[0.06em] uppercase transition-colors"
+                  className="inline-flex items-center gap-2.5 px-7 py-3.5 rounded-full bg-espresso hover:bg-clay active:bg-moss text-white text-xs font-semibold tracking-[0.06em] uppercase transition-all duration-150 active:scale-[0.97] cursor-pointer"
                 >
                   <span>Pilih Template Sekarang</span>
                   <span aria-hidden="true">→</span>
@@ -239,7 +239,7 @@ export const HelpSection: React.FC<HelpSectionProps> = ({ onOpenHelpPage }) => {
                       scrollToSection('help');
                     }
                   }}
-                  className="inline-flex items-center gap-2.5 px-6 py-3 rounded-full bg-espresso hover:bg-clay text-white text-xs font-semibold tracking-[0.04em] transition-colors"
+                  className="inline-flex items-center gap-2.5 px-6 py-3 rounded-full bg-espresso hover:bg-clay active:bg-moss text-white text-xs font-semibold tracking-[0.04em] transition-all duration-150 active:scale-[0.97] cursor-pointer"
                 >
                   <span>Lihat Semua Pertanyaan di Help</span>
                   <span aria-hidden="true">→</span>

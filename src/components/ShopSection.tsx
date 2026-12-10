@@ -257,7 +257,7 @@ export const ShopSection: React.FC<ShopSectionProps> = ({
             <button
               type="button"
               onClick={onOpenShopPage}
-              className="inline-flex items-center gap-2 px-5 py-2.5 rounded-full bg-espresso hover:bg-clay text-white text-xs font-semibold tracking-[0.04em] transition-colors whitespace-nowrap shrink-0"
+              className="inline-flex items-center gap-2 px-5 py-2.5 rounded-full bg-espresso hover:bg-clay active:bg-moss text-white text-xs font-semibold tracking-[0.04em] transition-all duration-150 active:scale-[0.97] whitespace-nowrap shrink-0 cursor-pointer"
             >
               <span>Lihat Semua ({PRODUCTS.length}) →</span>
             </button>
@@ -290,7 +290,7 @@ export const ShopSection: React.FC<ShopSectionProps> = ({
             <button
               type="button"
               onClick={onResetSearch}
-              className="inline-flex items-center justify-center px-6 py-3 rounded-full bg-espresso text-white text-xs font-semibold hover:bg-clay transition-colors"
+              className="inline-flex items-center justify-center px-6 py-3 rounded-full bg-espresso hover:bg-clay active:bg-moss text-white text-xs font-semibold transition-all duration-150 active:scale-[0.97] cursor-pointer"
             >
               Tampilkan Semua Template
             </button>
@@ -362,7 +362,7 @@ export const ShopSection: React.FC<ShopSectionProps> = ({
                             <button
                               type="button"
                               onClick={() => onOpenQuickView(product)}
-                              className="inline-flex items-center justify-center px-3 py-1.5 rounded-full border border-atelier bg-white hover:bg-linen hover:border-espresso/30 text-espresso text-[11px] font-semibold tracking-[0.02em] transition-colors whitespace-nowrap shrink-0"
+                              className="inline-flex items-center justify-center px-3 py-1.5 rounded-full border border-atelier bg-white hover:bg-espresso hover:text-white hover:border-espresso active:bg-clay active:text-white active:border-clay text-espresso text-[11px] font-semibold tracking-[0.02em] transition-all duration-150 active:scale-[0.97] whitespace-nowrap shrink-0 cursor-pointer"
                             >
                               Detail
                             </button>
@@ -370,7 +370,7 @@ export const ShopSection: React.FC<ShopSectionProps> = ({
                               href={targetUrl}
                               target="_blank"
                               rel="noopener noreferrer"
-                              className="inline-flex items-center justify-center px-3.5 py-1.5 rounded-full bg-espresso hover:bg-clay text-white text-[11px] font-semibold tracking-[0.04em] transition-colors whitespace-nowrap shrink-0"
+                              className="inline-flex items-center justify-center px-3.5 py-1.5 rounded-full bg-espresso hover:bg-clay active:bg-moss text-white text-[11px] font-semibold tracking-[0.04em] transition-all duration-150 active:scale-[0.97] whitespace-nowrap shrink-0 cursor-pointer"
                             >
                               Beli →
                             </a>

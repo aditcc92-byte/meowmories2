@@ -13,6 +13,7 @@ import {
 import { prefersReducedMotion } from '../utils/interactions';
 import { SiteFooter } from './ContactFooterSection';
 import { ProductThumbnail } from './ShopSection';
+import { ShopTutorialVideoSection } from './ShopTutorialVideoSection';
 
 interface ShopPageProps {
   activeCategory: ProductCategory;
@@ -196,18 +197,18 @@ export const ShopPage: React.FC<ShopPageProps> = ({
 
           {/* Single Fixed Copy Overlay aligned with page container */}
           <div className="relative z-20 w-full max-w-[1280px] mx-auto px-5 sm:px-14 lg:px-16 py-12 sm:py-16 pb-16 sm:pb-20 reveal-el from-bottom">
-            <div className="max-w-xl flex flex-col justify-between gap-7">
+            <div className="max-w-2xl flex flex-col justify-between gap-7">
               <div className="space-y-5">
                 <span className="inline-block px-3.5 py-1 rounded-full bg-white/90 border border-atelier text-[11px] font-semibold tracking-[0.06em] text-clay">
                   Koleksi Terbaru 2026
                 </span>
 
-                <h1 className="font-serif text-[clamp(34px,4.4vw,56px)] font-normal leading-[1.06] tracking-[-0.02em] text-espresso">
+                <h1 className="font-serif text-[clamp(42px,5.4vw,72px)] font-normal leading-[1.04] tracking-[-0.02em] text-espresso">
                   Bingkai estetik &amp; rapi{' '}
                   <em className="italic text-clay block sm:inline">di setiap momen.</em>
                 </h1>
 
-                <p className="text-sm sm:text-[15px] text-espresso/80 leading-[1.75] max-w-md">
+                <p className="text-base sm:text-[17px] text-espresso/80 leading-[1.7] max-w-xl">
                   Temukan template photostrip 2×6 inch dan 4R yang mudah diedit langsung di Canva Gratis tanpa watermark.
                 </p>
 
@@ -215,7 +216,7 @@ export const ShopPage: React.FC<ShopPageProps> = ({
                   <button
                     type="button"
                     onClick={scrollToCatalog}
-                    className="inline-flex items-center gap-2.5 px-7 py-3.5 rounded-full bg-espresso hover:bg-clay text-white text-xs font-semibold tracking-[0.04em] transition-colors"
+                    className="inline-flex items-center gap-2.5 px-7 py-3.5 rounded-full bg-espresso hover:bg-clay active:bg-moss text-white text-xs font-semibold tracking-[0.04em] transition-all duration-150 active:scale-[0.97] cursor-pointer"
                   >
                     <span>Jelajahi Koleksi</span>
                     <span aria-hidden="true">→</span>
@@ -429,7 +430,7 @@ export const ShopPage: React.FC<ShopPageProps> = ({
                   onSelectCategory('Semua');
                   onSearchChange('');
                 }}
-                className="px-6 py-3 rounded-full bg-espresso text-white text-xs font-semibold hover:bg-clay transition-colors"
+                className="px-6 py-3 rounded-full bg-espresso hover:bg-clay active:bg-moss text-white text-xs font-semibold transition-all duration-150 active:scale-[0.97] cursor-pointer"
               >
                 Reset Filter &amp; Pencarian
               </button>
@@ -471,7 +472,7 @@ export const ShopPage: React.FC<ShopPageProps> = ({
                             <button
                               type="button"
                               onClick={() => onOpenQuickView(product)}
-                              className="inline-flex items-center justify-center px-3.5 py-2 rounded-full border border-atelier bg-white hover:bg-linen hover:border-espresso/30 text-espresso text-xs font-semibold tracking-[0.02em] transition-colors whitespace-nowrap shrink-0"
+                              className="inline-flex items-center justify-center px-3.5 py-2 rounded-full border border-atelier bg-white hover:bg-espresso hover:text-white hover:border-espresso active:bg-clay active:text-white active:border-clay text-espresso text-xs font-semibold tracking-[0.02em] transition-all duration-150 active:scale-[0.97] whitespace-nowrap shrink-0 cursor-pointer"
                             >
                               Detail
                             </button>
@@ -479,7 +480,7 @@ export const ShopPage: React.FC<ShopPageProps> = ({
                               href={targetUrl}
                               target="_blank"
                               rel="noopener noreferrer"
-                              className="inline-flex items-center justify-center px-4 py-2 rounded-full bg-espresso hover:bg-clay text-white text-xs font-semibold tracking-[0.04em] transition-colors whitespace-nowrap shrink-0"
+                              className="inline-flex items-center justify-center px-4 py-2 rounded-full bg-espresso hover:bg-clay active:bg-moss text-white text-xs font-semibold tracking-[0.04em] transition-all duration-150 active:scale-[0.97] whitespace-nowrap shrink-0 cursor-pointer"
                             >
                               Beli →
                             </a>
@@ -494,6 +495,9 @@ export const ShopPage: React.FC<ShopPageProps> = ({
           )}
         </div>
       </section>
+
+      {/* 3B. Video Tutorial Cara Mengedit Template Canva (Right Below Products) */}
+      <ShopTutorialVideoSection />
 
       {/* 4. Secondary Rounded Custom Promo Banner matching reference screenshot */}
       <section className="py-8 sm:py-12">
@@ -516,7 +520,7 @@ export const ShopPage: React.FC<ShopPageProps> = ({
                   )}`}
                   target="_blank"
                   rel="noopener noreferrer"
-                  className="inline-flex items-center gap-2 px-6 py-3 rounded-full bg-clay hover:bg-espresso text-white text-xs font-semibold tracking-[0.04em] transition-colors"
+                  className="inline-flex items-center gap-2 px-6 py-3 rounded-full bg-clay hover:bg-espresso active:bg-moss text-white text-xs font-semibold tracking-[0.04em] transition-all duration-150 active:scale-[0.97] cursor-pointer"
                 >
                   <span>Pesan Custom Sekarang</span>
                   <span aria-hidden="true">→</span>
@@ -524,7 +528,7 @@ export const ShopPage: React.FC<ShopPageProps> = ({
                 <button
                   type="button"
                   onClick={() => onNavigateHome('home')}
-                  className="inline-flex items-center gap-2 px-6 py-3 rounded-full border border-atelier bg-white hover:bg-sand text-espresso text-xs font-semibold tracking-[0.04em] transition-colors"
+                  className="inline-flex items-center gap-2 px-6 py-3 rounded-full border border-atelier bg-white hover:bg-espresso hover:text-white hover:border-espresso active:bg-clay active:text-white active:border-clay text-espresso text-xs font-semibold tracking-[0.04em] transition-all duration-150 active:scale-[0.97] cursor-pointer"
                 >
                   Kembali ke Home
                 </button>

@@ -22,7 +22,7 @@ export const BlogPage: React.FC<BlogPageProps> = ({
   return (
     <div className="min-h-screen bg-canvas">
       {/* Header Section with Exclusive Background Photograph */}
-      <section className="relative overflow-hidden bg-linen border-b border-atelier py-16 sm:py-24">
+      <section className="relative w-full overflow-hidden bg-linen border-b border-atelier min-h-[440px] sm:min-h-[500px] flex items-center">
         <img
           src="/src/assets/images/blog_header_atelier_1795531112585.jpg"
           alt="Meja editorial jurnal MEOWMORIES dengan photostrip, kacamata, dan kopi hangat"
@@ -33,34 +33,31 @@ export const BlogPage: React.FC<BlogPageProps> = ({
         {/* Warm Atelier Readability Gradient Scrim */}
         <div
           aria-hidden="true"
-          className="pointer-events-none absolute inset-0 hidden lg:block"
+          className="pointer-events-none absolute inset-0 z-10 hidden lg:block"
           style={{
             background:
-              'linear-gradient(95deg, rgba(244, 239, 232, 0.96) 0%, rgba(244, 239, 232, 0.85) 48%, rgba(244, 239, 232, 0.28) 100%)',
+              'linear-gradient(95deg, rgba(244, 239, 232, 0.96) 0%, rgba(244, 239, 232, 0.86) 44%, rgba(244, 239, 232, 0.14) 100%)',
           }}
         />
         <div
           aria-hidden="true"
-          className="pointer-events-none absolute inset-0 lg:hidden"
+          className="pointer-events-none absolute inset-0 z-10 lg:hidden"
           style={{
             background:
-              'linear-gradient(180deg, rgba(244, 239, 232, 0.92) 0%, rgba(244, 239, 232, 0.85) 70%, rgba(244, 239, 232, 0.78) 100%)',
+              'linear-gradient(180deg, rgba(244, 239, 232, 0.92) 0%, rgba(244, 239, 232, 0.85) 68%, rgba(244, 239, 232, 0.72) 100%)',
           }}
         />
 
-        <div className="relative z-10 max-w-[1280px] mx-auto px-5 sm:px-8 reveal-el from-bottom">
-          <div className="flex flex-col md:flex-row md:items-end justify-between gap-6">
-            <div>
-              <h1 className="font-serif text-[clamp(38px,5vw,58px)] font-normal leading-[1.06] tracking-[-0.02em] text-espresso">
-                Baca Artikel <em className="italic text-clay">Terbaru.</em>
-              </h1>
-              <p className="mt-3 text-sm sm:text-[15px] text-espresso/80 max-w-xl leading-relaxed">
-                Kumpulan panduan cetak 4R, ide pose photobooth, rekomendasi kado, serta tips mengedit template photostrip di Canva Gratis.
-              </p>
-            </div>
-            <span className="inline-flex items-center px-4 py-1.5 rounded-full bg-white/85 backdrop-blur-sm border border-atelier text-xs font-semibold uppercase tracking-[0.14em] text-espresso tabular-nums self-start md:self-auto">
-              {ARTICLES.length} Artikel Editorial
-            </span>
+        <div className="relative z-20 w-full max-w-[1280px] mx-auto px-5 sm:px-14 lg:px-16 py-12 sm:py-16 pb-16 sm:pb-20 reveal-el from-bottom">
+          <div className="max-w-2xl space-y-5">
+            <h1 className="font-serif text-[clamp(42px,5.4vw,72px)] font-normal leading-[1.04] tracking-[-0.02em] text-espresso">
+              Cerita di Balik{' '}
+              <em className="italic text-clay block sm:inline">Setiap Bingkai.</em>
+            </h1>
+
+            <p className="text-base sm:text-[17px] text-espresso/80 leading-[1.7] max-w-xl">
+              Mulai dari panduan cetak 4R yang tajam hingga ide pose photobooth bersama sahabat, temukan inspirasi kreatif untuk membuat setiap lembar photostrip lebih berkesan.
+            </p>
           </div>
         </div>
       </section>
@@ -125,7 +122,7 @@ export const BlogPage: React.FC<BlogPageProps> = ({
                   <button
                     type="button"
                     onClick={() => onOpenArticle(article)}
-                    className="inline-flex items-center gap-2.5 px-6 py-3 rounded-full bg-espresso hover:bg-clay text-white text-xs font-semibold tracking-[0.04em] transition-colors"
+                    className="inline-flex items-center gap-2.5 px-6 py-3 rounded-full bg-espresso hover:bg-clay active:bg-moss text-white text-xs font-semibold tracking-[0.04em] transition-all duration-150 active:scale-[0.97] cursor-pointer"
                   >
                     <span>Baca Artikel</span>
                     <span aria-hidden="true">→</span>

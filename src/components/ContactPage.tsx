@@ -10,6 +10,7 @@ import {
   type ProductCategory,
 } from '../data/meowmoriesData';
 import { SiteFooter } from './ContactFooterSection';
+import { ComplaintSection } from './ComplaintSection';
 
 interface ContactPageProps {
   onNavigateHome: (section?: NavSectionId) => void;
@@ -98,8 +99,8 @@ export const ContactPage: React.FC<ContactPageProps> = ({
 
   return (
     <div className="min-h-screen bg-canvas text-espresso">
-      {/* 1. Full-Bleed Contact Us Header Banner */}
-      <section className="relative w-full overflow-hidden bg-espresso border-b border-atelier min-h-[300px] sm:min-h-[360px] flex items-center justify-center">
+      {/* 1. Full-Bleed Contact Us Editorial Header Banner */}
+      <section className="relative w-full overflow-hidden bg-espresso border-b border-atelier min-h-[440px] sm:min-h-[500px] flex items-center">
         <img
           src={STUDIO_IMAGES.contactHeader}
           alt="Meja studio stationery MEOWMORIES dengan pena kuningan, amplop linen, dan photostrip"
@@ -107,20 +108,27 @@ export const ContactPage: React.FC<ContactPageProps> = ({
           className="absolute inset-0 w-full h-full object-cover object-center"
         />
 
-        {/* Editorial Scrim for Crisp Centered Text */}
+        {/* Editorial Left-Weighted Scrim for Crisp Typography */}
         <div
           aria-hidden="true"
           className="pointer-events-none absolute inset-0"
           style={{
             background:
-              'linear-gradient(180deg, rgba(30, 27, 24, 0.56) 0%, rgba(30, 27, 24, 0.68) 100%)',
+              'linear-gradient(95deg, rgba(22, 19, 17, 0.84) 0%, rgba(22, 19, 17, 0.62) 52%, rgba(22, 19, 17, 0.36) 100%)',
           }}
         />
 
-        <div className="relative z-10 max-w-[780px] mx-auto px-5 sm:px-8 py-14 text-center space-y-3">
-          <h1 className="font-serif text-[clamp(38px,5vw,58px)] font-normal leading-[1.06] tracking-[-0.02em] text-white">
-            Contact Us
-          </h1>
+        <div className="relative z-10 w-full max-w-[1280px] mx-auto px-5 sm:px-14 lg:px-16 py-12 sm:py-16 pb-16 sm:pb-20 reveal-el from-bottom">
+          <div className="max-w-2xl space-y-5">
+            <h1 className="font-serif text-[clamp(42px,5.4vw,72px)] font-normal leading-[1.04] tracking-[-0.02em] text-white">
+              Ceritakan momenmu{' '}
+              <em className="italic block text-sand">kepada kami.</em>
+            </h1>
+
+            <p className="text-base sm:text-[17px] text-white/85 leading-[1.7] max-w-xl">
+              Punya ide desain photostrip custom, butuh bantuan edit template Canva Gratis, atau ingin kolaborasi untuk acaramu? Tim MEOWMORIES siap membantu mewujudkannya.
+            </p>
+          </div>
         </div>
       </section>
 
@@ -178,7 +186,7 @@ export const ContactPage: React.FC<ContactPageProps> = ({
                 </a>
 
                 <a
-                  href="mailto:meowmories@gmail.com"
+                  href="mailto:imay12790@gmail.com"
                   className="group flex items-start gap-3.5"
                 >
                   <span className="w-10 h-10 rounded-full bg-linen border border-atelier text-espresso group-hover:bg-clay group-hover:text-white group-hover:border-clay flex items-center justify-center shrink-0 transition-colors">
@@ -189,7 +197,7 @@ export const ContactPage: React.FC<ContactPageProps> = ({
                       Email Kami
                     </h3>
                     <p className="mt-1 text-xs sm:text-sm text-taupe">
-                      meowmories@gmail.com
+                      imay12790@gmail.com
                     </p>
                   </div>
                 </a>
@@ -205,16 +213,16 @@ export const ContactPage: React.FC<ContactPageProps> = ({
                   </span>
                   <div>
                     <h3 className="font-serif text-lg font-medium text-espresso group-hover:text-clay transition-colors">
-                      Website &amp; Lynk.id
+                      Lynk.id
                     </h3>
-                    <p className="mt-1 text-xs sm:text-sm text-taupe">
-                      meowmories.page.gd
+                    <p className="mt-1 text-xs sm:text-sm text-taupe group-hover:text-clay transition-colors">
+                      @meowmories
                     </p>
                   </div>
                 </a>
               </div>
 
-              {/* Subtle Studio Markers Strip (replacing third-party brand strip in reference) */}
+              {/* Subtle Studio Markers Strip */}
               <div className="pt-6 border-t border-atelier flex flex-wrap items-center gap-x-8 gap-y-3 text-xs tracking-[0.14em] uppercase text-taupe/85 font-semibold">
                 <span>Canva Free Ready</span>
                 <span aria-hidden="true" className="text-atelier">·</span>
@@ -347,7 +355,7 @@ export const ContactPage: React.FC<ContactPageProps> = ({
                 <div className="flex flex-wrap items-center gap-3">
                   <button
                     type="submit"
-                    className="px-7 py-3.5 rounded-full bg-espresso hover:bg-clay text-white text-xs font-semibold tracking-[0.04em] transition-colors whitespace-nowrap"
+                    className="px-7 py-3.5 rounded-full bg-espresso hover:bg-clay active:bg-moss text-white text-xs font-semibold tracking-[0.04em] transition-all duration-150 active:scale-[0.97] whitespace-nowrap cursor-pointer"
                   >
                     Kirim Pesan →
                   </button>
@@ -355,7 +363,7 @@ export const ContactPage: React.FC<ContactPageProps> = ({
                     href={buildWhatsAppHref()}
                     target="_blank"
                     rel="noopener noreferrer"
-                    className="px-6 py-3.5 rounded-full border border-atelier bg-white hover:bg-sand text-espresso text-xs font-semibold tracking-[0.04em] transition-colors whitespace-nowrap"
+                    className="px-6 py-3.5 rounded-full border border-atelier bg-white hover:bg-espresso hover:text-white hover:border-espresso active:bg-clay active:text-white active:border-clay text-espresso text-xs font-semibold tracking-[0.04em] transition-all duration-150 active:scale-[0.97] whitespace-nowrap cursor-pointer"
                   >
                     Chat via WhatsApp
                   </a>
@@ -365,6 +373,9 @@ export const ContactPage: React.FC<ContactPageProps> = ({
           </div>
         </div>
       </section>
+
+      {/* 2B. Shopee-Inspired Customer Complaint & Photo Evidence Center */}
+      <ComplaintSection onShowToast={onShowToast} />
 
       {/* 3. Social Media Showcase: TikTok & Instagram with Provided Screenshots + Kunjungi Buttons */}
       <section className="py-14 sm:py-20 bg-linen/70 border-y border-atelier">
@@ -411,7 +422,7 @@ export const ContactPage: React.FC<ContactPageProps> = ({
                   href={INSTAGRAM_URL}
                   target="_blank"
                   rel="noopener noreferrer"
-                  className="inline-flex items-center justify-center gap-2 px-5 py-2.5 rounded-full bg-espresso hover:bg-clay text-white text-xs font-semibold tracking-[0.04em] transition-colors whitespace-nowrap shrink-0"
+                  className="inline-flex items-center justify-center gap-2 px-5 py-2.5 rounded-full bg-espresso hover:bg-clay active:bg-moss text-white text-xs font-semibold tracking-[0.04em] transition-all duration-150 active:scale-[0.97] whitespace-nowrap shrink-0 cursor-pointer"
                 >
                   <span>Kunjungi</span>
                   <span aria-hidden="true">→</span>
@@ -467,7 +478,7 @@ export const ContactPage: React.FC<ContactPageProps> = ({
                   href={TIKTOK_URL}
                   target="_blank"
                   rel="noopener noreferrer"
-                  className="inline-flex items-center justify-center gap-2 px-5 py-2.5 rounded-full bg-espresso hover:bg-clay text-white text-xs font-semibold tracking-[0.04em] transition-colors whitespace-nowrap shrink-0"
+                  className="inline-flex items-center justify-center gap-2 px-5 py-2.5 rounded-full bg-espresso hover:bg-clay active:bg-moss text-white text-xs font-semibold tracking-[0.04em] transition-all duration-150 active:scale-[0.97] whitespace-nowrap shrink-0 cursor-pointer"
                 >
                   <span>Kunjungi</span>
                   <span aria-hidden="true">→</span>
@@ -534,7 +545,7 @@ export const ContactPage: React.FC<ContactPageProps> = ({
             <button
               type="button"
               onClick={onOpenShopPage}
-              className="inline-flex items-center gap-2 px-7 py-3.5 rounded-full bg-clay hover:bg-white hover:text-espresso text-white text-xs font-semibold tracking-[0.04em] transition-colors"
+              className="inline-flex items-center gap-2 px-7 py-3.5 rounded-full bg-clay hover:bg-white hover:text-espresso active:bg-moss active:text-white text-white text-xs font-semibold tracking-[0.04em] transition-all duration-150 active:scale-[0.97] cursor-pointer"
             >
               <span>Jelajahi Katalog Shop</span>
               <span aria-hidden="true">→</span>
@@ -542,7 +553,7 @@ export const ContactPage: React.FC<ContactPageProps> = ({
             <button
               type="button"
               onClick={onOpenHelpPage}
-              className="inline-flex items-center gap-2 px-6 py-3.5 rounded-full border border-white/30 hover:border-white text-white text-xs font-semibold tracking-[0.04em] transition-colors"
+              className="inline-flex items-center gap-2 px-6 py-3.5 rounded-full border border-white/30 hover:bg-white hover:text-espresso hover:border-white active:bg-clay active:text-white active:border-clay text-white text-xs font-semibold tracking-[0.04em] transition-all duration-150 active:scale-[0.97] cursor-pointer"
             >
               Lihat Pertanyaan Help
             </button>

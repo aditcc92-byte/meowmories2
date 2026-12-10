@@ -201,7 +201,7 @@ export const ContactFooterSection: React.FC<ContactFooterSectionProps> = ({
               <div className="flex flex-col sm:flex-row gap-3 pt-1">
                 <button
                   type="submit"
-                  className="flex-1 py-3.5 px-5 rounded-full bg-clay hover:bg-white hover:text-espresso text-white text-xs font-semibold uppercase tracking-[0.06em] transition-colors"
+                  className="flex-1 py-3.5 px-5 rounded-full bg-clay hover:bg-white hover:text-espresso active:bg-moss active:text-white text-white text-xs font-semibold uppercase tracking-[0.06em] transition-all duration-150 active:scale-[0.97] cursor-pointer"
                 >
                   Kirim Pesan →
                 </button>
@@ -210,7 +210,7 @@ export const ContactFooterSection: React.FC<ContactFooterSectionProps> = ({
                   target="_blank"
                   rel="noopener noreferrer"
                   onClick={() => onShowToast('Membuka WhatsApp...')}
-                  className="text-center py-3.5 px-5 rounded-full border border-white/25 hover:border-white text-white text-xs font-semibold uppercase tracking-[0.06em] transition-colors"
+                  className="text-center py-3.5 px-5 rounded-full border border-white/25 hover:bg-white hover:text-espresso hover:border-white active:bg-clay active:text-white active:border-clay text-white text-xs font-semibold uppercase tracking-[0.06em] transition-all duration-150 active:scale-[0.97] cursor-pointer"
                 >
                   Chat WA
                 </a>
@@ -248,9 +248,8 @@ export const SiteFooter: React.FC<{
           MEOWMORIES
         </span>
         <p className="text-sm text-white/65 max-w-sm leading-relaxed">
-          Studio template Canva photostrip untuk mengabadikan kenangan dengan tata letak bersih dan siap cetak.
+          Abadikan momen favoritmu dan ubah setiap foto menjadi kenangan indah yang bisa dikenang selamanya.
         </p>
-        <p className="text-[11px] font-medium text-sand">meowmories.page.gd</p>
       </div>
 
       <div className="md:col-span-2">
@@ -330,8 +329,8 @@ export const SiteFooter: React.FC<{
             </a>
           </li>
           <li>
-            <a href="mailto:meowmories@gmail.com" className="hover:text-clay transition-colors">
-              Email: meowmories@gmail.com
+            <a href="mailto:imay12790@gmail.com" className="hover:text-clay transition-colors">
+              Email: imay12790@gmail.com
             </a>
           </li>
         </ul>
@@ -339,7 +338,7 @@ export const SiteFooter: React.FC<{
     </div>
 
     <div className="pt-6 flex flex-col sm:flex-row justify-between gap-2 text-[11px] text-white/50">
-      <span>© 2026 MEOWMORIES — meowmories.page.gd</span>
+      <span>© 2026 MEOWMORIES</span>
       <span>100% Canva Free · Siap Cetak 2×6 &amp; 4R</span>
     </div>
   </footer>

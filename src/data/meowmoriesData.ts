@@ -83,7 +83,7 @@ export const PRODUCTS: Product[] = [
     frames: '4 Foto',
     sizes: '2×6 inch & 4R Siap Cetak',
     lynkUrl: 'https://lynk.id/meowmories/p4x1ro6qqmyn',
-    image: 'https://i.ibb.co.com/C52VtLj8/Birthday-Maroon.jpg',
+    image: '/assets/products/birthday-maroon.jpg',
     accentHex: '#4a6145',
     bestSeller: true,
     description:
@@ -97,7 +97,7 @@ export const PRODUCTS: Product[] = [
     frames: '4 Foto',
     sizes: '2×6 inch & 4R Siap Cetak',
     lynkUrl: 'https://lynk.id/meowmories/69301n69rlq6',
-    image: 'https://i.ibb.co.com/dsyWWTT1/City-Soerakarta.jpg',
+    image: '/assets/products/city-soerakarta.jpg',
     accentHex: '#5f7a58',
     bestSeller: true,
     description:
@@ -111,7 +111,7 @@ export const PRODUCTS: Product[] = [
     frames: '4 Foto',
     sizes: '2×6 inch & 4R Siap Cetak',
     lynkUrl: 'https://lynk.id/meowmories/r32724zw3442',
-    image: 'https://i.ibb.co.com/wNKDd9hz/Game-Roblox.jpg',
+    image: '/assets/products/game-roblox.jpg',
     accentHex: '#1f2d1f',
     description:
       'Terinspirasi dari dunia avatar Roblox yang playful dengan bingkai bersih dan aksen UI game minimalis untuk foto mabar.',
@@ -124,7 +124,7 @@ export const PRODUCTS: Product[] = [
     frames: '4 Foto',
     sizes: '2×6 inch & 4R Siap Cetak',
     lynkUrl: 'https://lynk.id/meowmories/r48jvjo62569',
-    image: 'https://i.ibb.co.com/hJz09yfK/Music-About-You.jpg',
+    image: '/assets/products/music-about-you.jpg',
     accentHex: '#1f2d1f',
     bestSeller: true,
     description:
@@ -138,7 +138,7 @@ export const PRODUCTS: Product[] = [
     frames: '3 Foto',
     sizes: '2×6 inch & 4R Siap Cetak',
     lynkUrl: 'https://lynk.id/meowmories/020gnv5qyen4',
-    image: 'https://i.ibb.co.com/23ZqZXF7/Music-Back-to-Friends.jpg',
+    image: '/assets/products/music-back-to-friends.jpg',
     accentHex: '#4a6145',
     description:
       'Terinspirasi dari nuansa lagu favorit dengan tata letak bersih dan sentuhan editorial untuk mengabadikan momen hangout.',
@@ -151,7 +151,7 @@ export const PRODUCTS: Product[] = [
     frames: '4 Foto',
     sizes: '2×6 inch & 4R Siap Cetak',
     lynkUrl: 'https://lynk.id/meowmories/n383qgqrrv8z',
-    image: 'https://i.ibb.co.com/tpZ1qVQF/Music-Peradaban.jpg',
+    image: '/assets/products/music-peradaban.jpg',
     accentHex: '#5f7a58',
     description:
       'Template photostrip edisi musik dengan karakter tipografi tegas dan nuansa panggung yang estetik.',
@@ -164,7 +164,7 @@ export const PRODUCTS: Product[] = [
     frames: '4 Foto',
     sizes: '2×6 inch & 4R Siap Cetak',
     lynkUrl: 'https://lynk.id/meowmories/og9m6lg6q2wy',
-    image: 'https://i.ibb.co.com/R4Z9gD25/University-Airlangga.jpg',
+    image: '/assets/products/university-airlangga.jpg',
     accentHex: '#1f2d1f',
     description:
       'Desain photostrip edisi Universitas Airlangga yang rapi dan elegan untuk momen wisuda dan sidang skripsi.',
@@ -177,7 +177,7 @@ export const PRODUCTS: Product[] = [
     frames: '4 Foto',
     sizes: '2×6 inch & 4R Siap Cetak',
     lynkUrl: 'https://lynk.id/meowmories/9dy7769v83z2',
-    image: 'https://i.ibb.co.com/LhDps0hh/University-Diponegoro.jpg',
+    image: '/assets/products/university-diponegoro.jpg',
     accentHex: '#4a6145',
     description:
       'Template photostrip edisi Universitas Diponegoro dengan sentuhan editorial kampus klasik untuk kelulusan.',
@@ -190,7 +190,7 @@ export const PRODUCTS: Product[] = [
     frames: '4 Foto',
     sizes: '2×6 inch & 4R Siap Cetak',
     lynkUrl: 'https://lynk.id/meowmories/929k99p88yx8',
-    image: 'https://i.ibb.co.com/3y4RpnDd/University-Gadjah-Mada.jpg',
+    image: '/assets/products/university-gadjah-mada.jpg',
     accentHex: '#5f7a58',
     bestSeller: true,
     description:
@@ -204,7 +204,7 @@ export const PRODUCTS: Product[] = [
     frames: '4 Foto',
     sizes: '2×6 inch & 4R Siap Cetak',
     lynkUrl: 'https://lynk.id/meowmories/zg276m6mvj5d',
-    image: 'https://i.ibb.co.com/dJsjkpr0/Univesity-Indonesia.jpg',
+    image: '/assets/products/university-indonesia.jpg',
     accentHex: '#1f2d1f',
     description:
       'Template edisi Universitas Indonesia dengan tata letak bersih dan ruang teks fakultas serta tahun kelulusan.',
@@ -217,7 +217,7 @@ export const PRODUCTS: Product[] = [
     frames: '4 Foto',
     sizes: '2×6 inch & 4R Siap Cetak',
     lynkUrl: 'https://lynk.id/meowmories/n0rlqglqqq7q',
-    image: 'https://i.ibb.co.com/zV2MY6Sv/University-Sebelas-Maret.jpg',
+    image: '/assets/products/university-sebelas-maret.jpg',
     accentHex: '#4a6145',
     description:
       'Bingkai photostrip edisi Universitas Sebelas Maret yang estetik dan mudah diedit di Canva Gratis untuk foto wisuda.',
@@ -230,7 +230,7 @@ export const PRODUCTS: Product[] = [
     frames: '4 Foto',
     sizes: '2×6 inch & 4R Siap Cetak',
     lynkUrl: 'https://lynk.id/meowmories/nzr845wj8yp7',
-    image: 'https://i.ibb.co.com/gMKQHr7k/University-State-Yogyakarta.jpg',
+    image: '/assets/products/university-state-yogyakarta.jpg',
     accentHex: '#5f7a58',
     description:
       'Template photostrip edisi Universitas Negeri Yogyakarta bergaya minimalis modern untuk menyimpan momen kampus.',
@@ -390,6 +390,6 @@ export const FAQS: FaqItem[] = [
   {
     question: 'Apa yang harus saya lakukan jika tautan template Canva tidak bisa dibuka?',
     answer:
-      'Pastikan kamu sudah masuk ke akun Canva terlebih dahulu melalui browser Chrome/Safari atau aplikasi Canva versi terbaru. Jika kendala masih berlanjut, hubungi admin via WhatsApp atau email meowmories@gmail.com dengan menyertakan bukti transaksi agar tautan baru segera dikirimkan.',
+      'Pastikan kamu sudah masuk ke akun Canva terlebih dahulu melalui browser Chrome/Safari atau aplikasi Canva versi terbaru. Jika kendala masih berlanjut, hubungi admin via WhatsApp atau email imay12790@gmail.com dengan menyertakan bukti transaksi agar tautan baru segera dikirimkan.',
   },
 ];
